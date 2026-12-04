@@ -264,3 +264,10 @@ We would like to thank the contributors of <a href="https://huggingface.co/tence
   howpublished = {\url{https://github.com/SkyworkAI/SkyReels-V1}}
 }
 ```
+
+
+## 🧰 Script Collection
+Each script is independent. No unified guarantee.
+Read source code before running.
+## 📄 License
+MIT
